@@ -156,18 +156,6 @@
     "product":"микрофон"
   },
   {
-    "id":389,
-    "product_name":"Наушники HYDRA S61 черный",
-    "price_tenge":4990,
-    "reviewer":"Нурия",
-    "date":"2020-09-08",
-    "review":"Пока лежит в коробке, не открывала.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"наушники"
-  },
-  {
     "id":624,
     "product_name":"Вешалка напольная Hancer VNO-756, металл\/пластик, 150x110 см, белый",
     "price_tenge":4597,
@@ -406,30 +394,6 @@
     "source":"synthetic",
     "language":"kk",
     "product":"патч-корд"
-  },
-  {
-    "id":297,
-    "product_name":"Телефон Balafunny BalaPhone",
-    "price_tenge":1625,
-    "reviewer":"Рамазан",
-    "date":"2021-12-29",
-    "review":"Спасибо, всё хорошо дошло.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"телефон"
-  },
-  {
-    "id":611,
-    "product_name":"Распашной шкаф A BLVD Garand, 80x240х50 см, белый",
-    "price_tenge":51490,
-    "reviewer":"Алия",
-    "date":"2025-04-21",
-    "review":"Какую оценку я должна поставить за товар и самому продавцу, когда мне пришлось бегать за продавцом чтобы он доделал свою работу на отлично? Целую неделю продавец кормил меня \"завтра-завтра апке\". И дело тут не потому что мы по его мнению неправильно сделали регулировку дверей, а в том что по технологии производства мебели. Двери должны быть на 3-4 мм уже ширины. В случае с Мухаммедом, ширина их дверей была 39.9 (при ширине половины шкафа 40 см) и поэтому двери не закрывались. Они попадали одна на другую внахлест. Но Мухаммед, вероятно, считает своих покупателей неучами, которые ничего не понимают в мебели. Да. Да я привезу новые двери. Нет не привез он другие двери. Он эти двери поставил так что они выходят за границы самого шкафа, \"зато сделал зазор между дверьми\". Как же я терпеть не могу такое отношение \"и так сойдёт\". Ну что ж?! Тогда и ставлю соответствующую оценку. Обращусь я снова к этому продавцу? Однозначно Нет! За версту буду обходить.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"шкаф"
   },
   {
     "id":639,
@@ -1212,18 +1176,6 @@
     "product":"наушники"
   },
   {
-    "id":722,
-    "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
-    "price_tenge":43877,
-    "reviewer":"Рауан",
-    "date":"2026-10-17",
-    "review":"Продавец өте нашар, адаммен сөйлесуді білмейді, диван сапасы да нашар.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"диван"
-  },
-  {
     "id":715,
     "product_name":"Внешний аккумулятор Xiaomi Mi Power Bank 3 Pro 20000 мАч черный",
     "price_tenge":9800,
@@ -1330,18 +1282,6 @@
     "source":"synthetic",
     "language":"kk",
     "product":"шкаф"
-  },
-  {
-    "id":336,
-    "product_name":"Аэрогриль EL-8L 8 л черный",
-    "price_tenge":17199,
-    "reviewer":"Жанна",
-    "date":"2024-04-21",
-    "review":"Передумал, хотел бы вернуть, но не знаю как.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"аэрогриль"
   },
   {
     "id":592,
@@ -1462,18 +1402,6 @@
     "source":"real",
     "language":"ru",
     "product":"диван"
-  },
-  {
-    "id":78,
-    "product_name":"Матрас T0970, 80x190x8 см",
-    "price_tenge":8004,
-    "reviewer":"Рамазан",
-    "date":"2026-03-23",
-    "review":"Отзыв оставляю, чтобы поблагодарить за быструю доставку.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"матрас"
   },
   {
     "id":535,
@@ -1642,18 +1570,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"колонка"
-  },
-  {
-    "id":514,
-    "product_name":"Батарейка AAA Duracell 12 шт",
-    "price_tenge":940,
-    "reviewer":"Абылайхан",
-    "date":"2025-04-07",
-    "review":"Подскажите, где найти гарантийный талон, не нашла в упаковке.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"батарейка"
   },
   {
     "id":396,
@@ -1884,18 +1800,6 @@
     "product":"машинка"
   },
   {
-    "id":179,
-    "product_name":"Телефон Balafunny BalaPhone",
-    "price_tenge":1625,
-    "reviewer":"Виктор",
-    "date":"2026-04-14",
-    "review":"Товар обычный, ничего плохого и ничего хорошего.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"телефон"
-  },
-  {
     "id":436,
     "product_name":"Электрочайник ZY-303 черный, серебристый",
     "price_tenge":2997,
@@ -2026,18 +1930,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"кронштейн"
-  },
-  {
-    "id":497,
-    "product_name":"Вешалка напольная Hancer VNO-756, металл\/пластик, 150x110 см, белый",
-    "price_tenge":4597,
-    "reviewer":"Динара",
-    "date":"2026-05-02",
-    "review":"Орташа, ерекше ештеңе жоқ.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"kk",
-    "product":"вешалка"
   },
   {
     "id":701,
@@ -2544,18 +2436,6 @@
     "product":"пароочиститель"
   },
   {
-    "id":426,
-    "product_name":"Внешний аккумулятор Xiaomi Mi Power Bank 3 Pro 20000 мАч черный",
-    "price_tenge":9800,
-    "reviewer":"Диана",
-    "date":"2023-12-17",
-    "review":"Сыну понравилось, мне тоже.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"аккумулятор"
-  },
-  {
     "id":778,
     "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
     "price_tenge":43877,
@@ -2590,18 +2470,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"попсокет"
-  },
-  {
-    "id":251,
-    "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
-    "price_tenge":43877,
-    "reviewer":"Alua",
-    "date":"2020-09-01",
-    "review":"Покупкой довольна, всё как в описании.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"диван"
   },
   {
     "id":325,
@@ -2676,18 +2544,6 @@
     "product":"сумка"
   },
   {
-    "id":881,
-    "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
-    "price_tenge":849,
-    "reviewer":"Мурат",
-    "date":"2021-09-21",
-    "review":"Хорошее соотношение цена-качество, рекомендую.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"спрей"
-  },
-  {
     "id":517,
     "product_name":"Ноутбук HYDRA Home H20 15.6\" \/ Intel Pentium N4200 \/ 12 Гб \/ SSD 512 Гб \/ HD Graphics 500 \/ Win 10 \/ MKII серебристый",
     "price_tenge":160000,
@@ -2710,42 +2566,6 @@
     "source":"real",
     "language":"ru",
     "product":"патч-корд"
-  },
-  {
-    "id":906,
-    "product_name":"Матрас T0970, 80x190x8 см",
-    "price_tenge":8004,
-    "reviewer":"Ирина",
-    "date":"2021-01-17",
-    "review":"Для своей цены нормально, но не более того.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"матрас"
-  },
-  {
-    "id":117,
-    "product_name":"Батарейка AAA Duracell 12 шт",
-    "price_tenge":940,
-    "reviewer":"Мурат",
-    "date":"2026-04-20",
-    "review":"Так себе, но за такие деньги ничего другого не ожидала.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"батарейка"
-  },
-  {
-    "id":458,
-    "product_name":"Распашной шкаф A BLVD Garand, 80x240х50 см, белый",
-    "price_tenge":51490,
-    "reviewer":"Камила",
-    "date":"2022-03-12",
-    "review":"Хороший продавец, быстро ответил на все вопросы.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"шкаф"
   },
   {
     "id":438,
@@ -3300,18 +3120,6 @@
     "product":"пароочиститель"
   },
   {
-    "id":220,
-    "product_name":"Аэрогриль EL-8L 8 л черный",
-    "price_tenge":17199,
-    "reviewer":"Asem",
-    "date":"2024-08-08",
-    "review":"Нужен ли гарантийный талон, не нашла в коробке.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"аэрогриль"
-  },
-  {
     "id":626,
     "product_name":"Кабель Lige USB TypeC (M), Lightning, 1 м, Шнур айфон Type-C Lightning белый",
     "price_tenge":279,
@@ -3432,18 +3240,6 @@
     "product":"телефон"
   },
   {
-    "id":816,
-    "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
-    "price_tenge":849,
-    "reviewer":"Андрей",
-    "date":"2023-08-01",
-    "review":"Нормальный товар, без изысков.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"спрей"
-  },
-  {
     "id":843,
     "product_name":"Зарядное устройство OMG L01 Lightning, USB Type-C 30 Вт белый",
     "price_tenge":4990,
@@ -3514,18 +3310,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"диван"
-  },
-  {
-    "id":698,
-    "product_name":"Матрас T0970, 80x190x8 см",
-    "price_tenge":8004,
-    "reviewer":"Алия",
-    "date":"2024-12-17",
-    "review":"Хороший матрас, купила детскую кровать. Раньше срока доставили.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"матрас"
   },
   {
     "id":716,
@@ -3672,18 +3456,6 @@
     "product":"клавиатура"
   },
   {
-    "id":94,
-    "product_name":"Машинка Police Lamborghini на радиоуправлении 115567",
-    "price_tenge":3250,
-    "reviewer":"Айгерим",
-    "date":"2022-08-08",
-    "review":"Пришло раньше срока, упаковано хорошо, пока всё устраивает.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"машинка"
-  },
-  {
     "id":105,
     "product_name":"Зарядное устройство OMG L01 Lightning, USB Type-C 30 Вт белый",
     "price_tenge":4990,
@@ -3706,18 +3478,6 @@
     "source":"real",
     "language":"ru",
     "product":"микрофон"
-  },
-  {
-    "id":939,
-    "product_name":"Распашной шкаф A BLVD Garand, 80x240х50 см, белый",
-    "price_tenge":51490,
-    "reviewer":"Ruslan",
-    "date":"2025-06-15",
-    "review":"Выбирал по отзывам, всё как у остальных.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"шкаф"
   },
   {
     "id":587,
@@ -3948,18 +3708,6 @@
     "product":"аккумулятор"
   },
   {
-    "id":567,
-    "product_name":"Сумка 9011 до 15.6\" черный",
-    "price_tenge":2906,
-    "reviewer":"Сардорбек",
-    "date":"2026-01-31",
-    "review":"Күшті екен.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"сумка"
-  },
-  {
     "id":988,
     "product_name":"Пароочиститель WEX PowerSteam X + подарок серый, желтый",
     "price_tenge":25900,
@@ -3982,18 +3730,6 @@
     "source":"real",
     "language":"ru",
     "product":"стабилизатор"
-  },
-  {
-    "id":104,
-    "product_name":"Телефон Balafunny BalaPhone",
-    "price_tenge":1625,
-    "reviewer":"Жулдыз",
-    "date":"2025-05-20",
-    "review":"Пластик пен дыбысталғаны сапалы! Тақпақ-өлеңдерді айтатын болсам, бір басқышқа бір тақпақ, не бір өлең ғана тиесілі. Репертуар өте санаулы.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"телефон"
   },
   {
     "id":162,
@@ -4260,30 +3996,6 @@
     "product":"кресло"
   },
   {
-    "id":565,
-    "product_name":"Сумка 9011 до 15.6\" черный",
-    "price_tenge":2906,
-    "reviewer":"Қарлығаш",
-    "date":"2026-02-26",
-    "review":"Күшті келді.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"сумка"
-  },
-  {
-    "id":782,
-    "product_name":"Мышь DI-STYLE GM-6 черный",
-    "price_tenge":2900,
-    "reviewer":"Ruslan",
-    "date":"2023-01-19",
-    "review":"Больше никаких комментариев.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"мышь"
-  },
-  {
     "id":64,
     "product_name":"Мышь DI-STYLE GM-6 черный",
     "price_tenge":2900,
@@ -4354,18 +4066,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"флешка"
-  },
-  {
-    "id":37,
-    "product_name":"Кабель Lige USB TypeC (M), Lightning, 1 м, Шнур айфон Type-C Lightning белый",
-    "price_tenge":279,
-    "reviewer":"Айым",
-    "date":"2020-05-10",
-    "review":"Пока без претензий, пользоваться только начала.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"кабель"
   },
   {
     "id":959,
@@ -4644,18 +4344,6 @@
     "product":"батарейка"
   },
   {
-    "id":373,
-    "product_name":"Портативная колонка OPPONAI Bas-8238 черный",
-    "price_tenge":33930,
-    "reviewer":"Қалдыбек",
-    "date":"2025-12-01",
-    "review":"Ожидание - реальность.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"колонка"
-  },
-  {
     "id":73,
     "product_name":"Машинка Police Lamborghini на радиоуправлении 115567",
     "price_tenge":3250,
@@ -4812,18 +4500,6 @@
     "product":"вешалка"
   },
   {
-    "id":555,
-    "product_name":"Клавиатура MINSHANG MS-988 черный",
-    "price_tenge":2900,
-    "reviewer":"Данияр",
-    "date":"2021-11-13",
-    "review":"Забрала в пункте выдачи, упаковка целая, остальное узнаю позже.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"клавиатура"
-  },
-  {
     "id":859,
     "product_name":"Матрас T0970, 80x190x8 см",
     "price_tenge":8004,
@@ -4968,18 +4644,6 @@
     "product":"штатив"
   },
   {
-    "id":650,
-    "product_name":"Вешалка напольная Hancer VNO-756, металл\/пластик, 150x110 см, белый",
-    "price_tenge":4597,
-    "reviewer":"Жандос",
-    "date":"2022-10-28",
-    "review":"Отвечу позже, нужно время протестировать.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"вешалка"
-  },
-  {
     "id":676,
     "product_name":"Распашной шкаф A BLVD Garand, 160x240х50 см, черный, белый",
     "price_tenge":90000,
@@ -5074,18 +4738,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"матрас"
-  },
-  {
-    "id":139,
-    "product_name":"Электрочайник ZielBer ZL-504 черный",
-    "price_tenge":4999,
-    "reviewer":"Зарина",
-    "date":"2021-05-20",
-    "review":"Привезли вовремя, качество среднее, повторно не закажу.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"чайник"
   },
   {
     "id":86,
@@ -5194,18 +4846,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"шкаф"
-  },
-  {
-    "id":993,
-    "product_name":"Телефон Balafunny BalaPhone",
-    "price_tenge":1625,
-    "reviewer":"Азамат",
-    "date":"2020-12-24",
-    "review":"Просто хотел узнать, действует ли гарантия на этот товар.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"телефон"
   },
   {
     "id":684,
@@ -5410,18 +5050,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"мышь"
-  },
-  {
-    "id":647,
-    "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
-    "price_tenge":43877,
-    "reviewer":"Гаухар",
-    "date":"2023-08-12",
-    "review":"Пока не могу оценить, ещё не открывала.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"диван"
   },
   {
     "id":749,
@@ -5808,18 +5436,6 @@
     "product":"колонка"
   },
   {
-    "id":558,
-    "product_name":"Вешалка напольная Hancer VNO-756, металл\/пластик, 150x110 см, белый",
-    "price_tenge":4597,
-    "reviewer":"Денис",
-    "date":"2024-07-15",
-    "review":"Всё пришло, как заказывала, спасибо за оперативность.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"вешалка"
-  },
-  {
     "id":854,
     "product_name":"Пароочиститель WEX PowerSteam X + подарок серый, желтый",
     "price_tenge":25900,
@@ -5878,18 +5494,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"аэрогриль"
-  },
-  {
-    "id":593,
-    "product_name":"Распашной шкаф A BLVD Garand, 80x240х50 см, белый",
-    "price_tenge":51490,
-    "reviewer":"Салтанат",
-    "date":"2025-12-27",
-    "review":"Сапасы жақсы, ұнады.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"шкаф"
   },
   {
     "id":930,
@@ -6060,30 +5664,6 @@
     "product":"диван"
   },
   {
-    "id":743,
-    "product_name":"Sugarlife крем SPF 50+ для всех типов кожи PA+++ для лица 30 г",
-    "price_tenge":1200,
-    "reviewer":"Рамазан",
-    "date":"2020-09-30",
-    "review":"Заказ получил, спасибо, остальное по результатам использования.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"крем"
-  },
-  {
-    "id":513,
-    "product_name":"Распашной шкаф A BLVD Garand, 80x240х50 см, белый",
-    "price_tenge":51490,
-    "reviewer":"Татьяна",
-    "date":"2026-01-02",
-    "review":"Вроде бы нормально, проверю в течение недели.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"шкаф"
-  },
-  {
     "id":862,
     "product_name":"Sugarlife крем SPF 50+ для всех типов кожи PA+++ для лица 30 г",
     "price_tenge":1200,
@@ -6228,18 +5808,6 @@
     "product":"карта памяти"
   },
   {
-    "id":205,
-    "product_name":"Распашной шкаф A BLVD Garand, 160x240х50 см, черный, белый",
-    "price_tenge":90000,
-    "reviewer":"Азамат",
-    "date":"2026-08-24",
-    "review":"Не знаю, на что рассчитывали, но мне всё подошло.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"шкаф"
-  },
-  {
     "id":652,
     "product_name":"Матрас T0970, 80x190x8 см",
     "price_tenge":8004,
@@ -6310,30 +5878,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"вафельница"
-  },
-  {
-    "id":946,
-    "product_name":"Телефон Balafunny BalaPhone",
-    "price_tenge":1625,
-    "reviewer":"Динара",
-    "date":"2021-05-26",
-    "review":"Ожидала большего, но и разочарованной не назвала бы.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"телефон"
-  },
-  {
-    "id":896,
-    "product_name":"Аэрогриль EL-8L 8 л черный",
-    "price_tenge":17199,
-    "reviewer":"Asem",
-    "date":"2023-01-22",
-    "review":"Для разовой задачи подойдёт, надолго покупать не стоит.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"аэрогриль"
   },
   {
     "id":482,
@@ -6490,18 +6034,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"карта памяти"
-  },
-  {
-    "id":284,
-    "product_name":"Электрочайник ZY-303 черный, серебристый",
-    "price_tenge":2997,
-    "reviewer":"Dana",
-    "date":"2024-04-24",
-    "review":"Всё в порядке, получил то, что заказывал.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"чайник"
   },
   {
     "id":411,
@@ -6684,18 +6216,6 @@
     "product":"диван"
   },
   {
-    "id":495,
-    "product_name":"Внешний аккумулятор Xiaomi Mi Power Bank 3 Pro 20000 мАч черный",
-    "price_tenge":9800,
-    "reviewer":"Карина",
-    "date":"2022-02-06",
-    "review":"Меня всё устраивает, продавцу спасибо за быструю отправку.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"аккумулятор"
-  },
-  {
     "id":264,
     "product_name":"Аэрогриль EL-8L 8 л черный",
     "price_tenge":17199,
@@ -6780,18 +6300,6 @@
     "product":"пароочиститель"
   },
   {
-    "id":258,
-    "product_name":"Офисное кресло Sport&Fitness SFBRCS14, черный",
-    "price_tenge":14800,
-    "reviewer":"Жанна",
-    "date":"2025-04-08",
-    "review":"Взяла вторую такую же, в первый раз всё устроило.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"кресло"
-  },
-  {
     "id":695,
     "product_name":"Матрас T0970, 80x190x8 см",
     "price_tenge":8004,
@@ -6802,18 +6310,6 @@
     "source":"real",
     "language":"ru",
     "product":"матрас"
-  },
-  {
-    "id":93,
-    "product_name":"USB Flash карта GERLAX 6975011273610 16 Гб серебристый",
-    "price_tenge":2032,
-    "reviewer":"Данияр",
-    "date":"2024-03-08",
-    "review":"Без претензий, но и без восторга.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"флешка"
   },
   {
     "id":265,
@@ -6922,30 +6418,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"чехол"
-  },
-  {
-    "id":895,
-    "product_name":"Попсокет Anker попсокет черный",
-    "price_tenge":50,
-    "reviewer":"Рамазан",
-    "date":"2026-08-02",
-    "review":"Магазин нормальный, но свой заказ я бы повторять не стала.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"попсокет"
-  },
-  {
-    "id":474,
-    "product_name":"Мышь DI-STYLE GM-6 черный",
-    "price_tenge":2900,
-    "reviewer":"Жасұлан",
-    "date":"2026-10-21",
-    "review":"Темуда арзан екен, қымбатқа алып қойыппын. 600 тг Темуда.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"мышь"
   },
   {
     "id":549,
@@ -7080,30 +6552,6 @@
     "product":"сумка"
   },
   {
-    "id":754,
-    "product_name":"Офисное кресло BGY2024010, серый",
-    "price_tenge":24990,
-    "reviewer":"Ақжарқын",
-    "date":"2025-09-01",
-    "review":"Кресло ұнады, керемет!.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"кресло"
-  },
-  {
-    "id":225,
-    "product_name":"CHANEL Chance Eau Fraiche парфюмерная вода EDP 100 мл, для женщин",
-    "price_tenge":109510,
-    "reviewer":"Рамазан",
-    "date":"2024-08-20",
-    "review":"Взял в подарок, внешне выглядит прилично.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"парфюм"
-  },
-  {
     "id":670,
     "product_name":"Микрофон Oudiobop OP-909 серебристый",
     "price_tenge":3874,
@@ -7224,18 +6672,6 @@
     "product":"спрей"
   },
   {
-    "id":87,
-    "product_name":"Вешалка напольная Hancer VNO-756, металл\/пластик, 150x110 см, белый",
-    "price_tenge":4597,
-    "reviewer":"Alua",
-    "date":"2022-09-20",
-    "review":"Вопросов нет, пока что всё устраивает.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"вешалка"
-  },
-  {
     "id":292,
     "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
     "price_tenge":849,
@@ -7272,18 +6708,6 @@
     "product":"чехол"
   },
   {
-    "id":856,
-    "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
-    "price_tenge":43877,
-    "reviewer":"Татьяна",
-    "date":"2023-12-19",
-    "review":"Дал детям, пока никто не жалуется.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"диван"
-  },
-  {
     "id":515,
     "product_name":"Зарядное устройство OMG L01 Lightning, USB Type-C 30 Вт белый",
     "price_tenge":4990,
@@ -7306,18 +6730,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"батарейка"
-  },
-  {
-    "id":550,
-    "product_name":"Мышь DI-STYLE GM-6 черный",
-    "price_tenge":2900,
-    "reviewer":"Жулдыз",
-    "date":"2023-12-07",
-    "review":"Брал по акции, цену оправдывает.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"мышь"
   },
   {
     "id":857,
@@ -7594,18 +7006,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"пароочиститель"
-  },
-  {
-    "id":437,
-    "product_name":"USB Flash карта GERLAX 6975011273610 16 Гб серебристый",
-    "price_tenge":2032,
-    "reviewer":"Саги",
-    "date":"2026-09-13",
-    "review":"Стемит влешка.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"флешка"
   },
   {
     "id":318,
@@ -8232,18 +7632,6 @@
     "product":"чайник"
   },
   {
-    "id":141,
-    "product_name":"Sugarlife крем SPF 50+ для всех типов кожи PA+++ для лица 30 г",
-    "price_tenge":1200,
-    "reviewer":"Рыскүл",
-    "date":"2026-06-28",
-    "review":"Қатты күшті емес, бағасына стоит!",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"крем"
-  },
-  {
     "id":467,
     "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
     "price_tenge":43877,
@@ -8304,18 +7692,6 @@
     "product":"аэрогриль"
   },
   {
-    "id":695,
-    "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
-    "price_tenge":43877,
-    "reviewer":"Алихан",
-    "date":"2021-02-26",
-    "review":"Сойдёт, не лучше и не хуже аналогов.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"диван"
-  },
-  {
     "id":31,
     "product_name":"Телефон Balafunny BalaPhone",
     "price_tenge":1625,
@@ -8326,18 +7702,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"телефон"
-  },
-  {
-    "id":283,
-    "product_name":"Электрочайник ZielBer ZL-504 черный",
-    "price_tenge":4999,
-    "reviewer":"Нуржан",
-    "date":"2026-11-13",
-    "review":"Бюджетный вариант. Долго закипает. Но работает.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"чайник"
   },
   {
     "id":467,
@@ -8760,18 +8124,6 @@
     "product":"вешалка"
   },
   {
-    "id":267,
-    "product_name":"Распашной шкаф A BLVD Garand, 160x240х50 см, черный, белый",
-    "price_tenge":90000,
-    "reviewer":"Alua",
-    "date":"2020-04-01",
-    "review":"Не скажу, что плохо, но и не хорошо, средне.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"шкаф"
-  },
-  {
     "id":387,
     "product_name":"Наушники HYDRA S61 черный",
     "price_tenge":4990,
@@ -8854,18 +8206,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"микрофон"
-  },
-  {
-    "id":438,
-    "product_name":"USB Flash карта GERLAX 6975011273610 16 Гб серебристый",
-    "price_tenge":2032,
-    "reviewer":"Айдос",
-    "date":"2026-09-11",
-    "review":"Музыкасы ұнаған жоқ.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"флешка"
   },
   {
     "id":8,
@@ -9120,18 +8460,6 @@
     "product":"шкаф"
   },
   {
-    "id":728,
-    "product_name":"Наушники HYDRA S61 черный",
-    "price_tenge":4990,
-    "reviewer":"Асхат",
-    "date":"2020-09-06",
-    "review":"Заказывал для подарка, пока не знаю как отреагирует.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"наушники"
-  },
-  {
     "id":378,
     "product_name":"Микрофон SinG-e 2М506 черный, серый",
     "price_tenge":7890,
@@ -9216,30 +8544,6 @@
     "product":"клавиатура"
   },
   {
-    "id":380,
-    "product_name":"Микрофон SinG-e 2М506 черный, серый",
-    "price_tenge":7890,
-    "reviewer":"Айгуль",
-    "date":"2026-03-22",
-    "review":"Хорошие микрофоны, упаковка отличная, доставили раньше срока.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"микрофон"
-  },
-  {
-    "id":948,
-    "product_name":"Портативная колонка JBL GO 4 черный",
-    "price_tenge":15500,
-    "reviewer":"Абылайхан",
-    "date":"2026-08-23",
-    "review":"Забыла написать отзыв, всё получила хорошо.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"колонка"
-  },
-  {
     "id":479,
     "product_name":"Мышь DI-STYLE GM-6 черный",
     "price_tenge":2900,
@@ -9312,18 +8616,6 @@
     "product":"кресло"
   },
   {
-    "id":455,
-    "product_name":"Ручной штатив Borofone BY14 черный",
-    "price_tenge":1945,
-    "reviewer":"Nazym",
-    "date":"2025-11-03",
-    "review":"Всё пришло в целости, остальное попробую позже, потом допишу отзыв.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"штатив"
-  },
-  {
     "id":710,
     "product_name":"Кабель Lige USB TypeC (M), Lightning, 1 м, Шнур айфон Type-C Lightning белый",
     "price_tenge":279,
@@ -9358,18 +8650,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"шкаф"
-  },
-  {
-    "id":612,
-    "product_name":"Клавиатура MINSHANG MS-988 черный",
-    "price_tenge":2900,
-    "reviewer":"Салтанат",
-    "date":"2021-05-03",
-    "review":"Товар соответствует цене, жаловаться не на что.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"клавиатура"
   },
   {
     "id":11,
@@ -9528,18 +8808,6 @@
     "product":"кресло"
   },
   {
-    "id":439,
-    "product_name":"Попсокет Anker попсокет черный",
-    "price_tenge":50,
-    "reviewer":"Aynur",
-    "date":"2023-05-18",
-    "review":"Оценю позже, после недели использования.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"попсокет"
-  },
-  {
     "id":621,
     "product_name":"Внешний аккумулятор Xiaomi Mi Power Bank 3 Pro 20000 мАч черный",
     "price_tenge":9800,
@@ -9610,18 +8878,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"парфюм"
-  },
-  {
-    "id":218,
-    "product_name":"Портативная колонка JBL GO 4 черный",
-    "price_tenge":15500,
-    "reviewer":"Арман",
-    "date":"2020-04-15",
-    "review":"Продавец ответил быстро, но вопрос так и не решился.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"колонка"
   },
   {
     "id":672,
@@ -9802,18 +9058,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"аэрогриль"
-  },
-  {
-    "id":651,
-    "product_name":"Машинка Police Lamborghini на радиоуправлении 115567",
-    "price_tenge":3250,
-    "reviewer":"Денис",
-    "date":"2026-03-12",
-    "review":"Әзірге ештеңе дей алмаймын, қолданып көремін.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"kk",
-    "product":"машинка"
   },
   {
     "id":501,
@@ -10044,18 +9288,6 @@
     "product":"чайник"
   },
   {
-    "id":106,
-    "product_name":"Машинка Police Lamborghini на радиоуправлении 115567",
-    "price_tenge":3250,
-    "reviewer":"Mariam",
-    "date":"2022-04-30",
-    "review":"Мне подарили, пользуюсь, всё устраивает.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"машинка"
-  },
-  {
     "id":971,
     "product_name":"CHANEL Chance Eau Fraiche парфюмерная вода EDP 100 мл, для женщин",
     "price_tenge":109510,
@@ -10100,18 +9332,6 @@
     "review":"Не включается с первого дня, меняли батарейки, нет эффекта.",
     "problem_type":"damaged",
     "source":"synthetic",
-    "language":"ru",
-    "product":"телефон"
-  },
-  {
-    "id":91,
-    "product_name":"Телефон Balafunny BalaPhone",
-    "price_tenge":1625,
-    "reviewer":"Баян",
-    "date":"2026-04-17",
-    "review":"Не успели поиграть, ребенок уронил, сразу сломался.",
-    "problem_type":"other",
-    "source":"real",
     "language":"ru",
     "product":"телефон"
   },
@@ -10294,18 +9514,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"чехол"
-  },
-  {
-    "id":861,
-    "product_name":"Аэрогриль EL-8L 8 л черный",
-    "price_tenge":17199,
-    "reviewer":"Айым",
-    "date":"2021-10-23",
-    "review":"Не оправдало ожиданий, но не критично, пользоваться можно.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"аэрогриль"
   },
   {
     "id":770,
@@ -10680,18 +9888,6 @@
     "product":"чайник"
   },
   {
-    "id":313,
-    "product_name":"Пароочиститель WEX PowerSteam X + подарок серый, желтый",
-    "price_tenge":25900,
-    "reviewer":"Галина",
-    "date":"2026-06-15",
-    "review":"Пока не могу оценить. В инструкции нужно пройти синхронизацию, которая мне не удалась. 11. 06 написала смс в магазин. 13. 06 ответили, но я уже смогла включить аппарат по совету подруги. Захотела помыть окна, насадка есть, а она не крепится. Ответ с магазина не пришел. Сетевой шнур заявлен 2м, но он 1, 5.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"пароочиститель"
-  },
-  {
     "id":465,
     "product_name":"Стабилизатор напряжения 1 кВт АСН-1000\/1-Ц Ресанта релейный, 140-260В, однофазный 63\/6\/2",
     "price_tenge":21890,
@@ -10956,30 +10152,6 @@
     "product":"диван"
   },
   {
-    "id":283,
-    "product_name":"Офисное кресло BGY2024010, серый",
-    "price_tenge":24990,
-    "reviewer":"Артём",
-    "date":"2021-04-26",
-    "review":"Жақсы келді, бәрі ұнады, рақмет.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"kk",
-    "product":"кресло"
-  },
-  {
-    "id":303,
-    "product_name":"Пароочиститель WEX PowerSteam X + подарок серый, желтый",
-    "price_tenge":25900,
-    "reviewer":"Татьяна",
-    "date":"2026-10-28",
-    "review":"Доставка быстрая, вовремя. Были вопросы по эксплуатации поставщику, ответили сразу, обещали перезвонить и пропали. Пароочиститель не шумный, мощный, мне нравится, что маленький, только почему-то отработал и потом лужа.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"пароочиститель"
-  },
-  {
     "id":726,
     "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
     "price_tenge":43877,
@@ -11052,18 +10224,6 @@
     "product":"телефон"
   },
   {
-    "id":485,
-    "product_name":"Мышь DI-STYLE GM-6 черный",
-    "price_tenge":2900,
-    "reviewer":"Нургиса",
-    "date":"2026-01-24",
-    "review":"За свою цену хорошо.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"мышь"
-  },
-  {
     "id":243,
     "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
     "price_tenge":849,
@@ -11074,18 +10234,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"спрей"
-  },
-  {
-    "id":568,
-    "product_name":"Сумка 9011 до 15.6\" черный",
-    "price_tenge":2906,
-    "reviewer":"Гульмира",
-    "date":"2025-12-28",
-    "review":"Товар отличный. Нам понравилась.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"сумка"
   },
   {
     "id":300,
@@ -11376,18 +10524,6 @@
     "product":"спрей"
   },
   {
-    "id":254,
-    "product_name":"Моющий пылесос MELMAR All-in-One PR-651B белый, черный",
-    "price_tenge":66990,
-    "reviewer":"Елена",
-    "date":"2026-04-11",
-    "review":"Мне не понравился, выбирала по отзывам, но я разочарована.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"пылесос"
-  },
-  {
     "id":465,
     "product_name":"Наушники HYDRA S61 черный",
     "price_tenge":4990,
@@ -11506,18 +10642,6 @@
     "source":"real",
     "language":"ru",
     "product":"шкаф"
-  },
-  {
-    "id":544,
-    "product_name":"USB Flash карта GERLAX 6975011273610 16 Гб серебристый",
-    "price_tenge":2032,
-    "reviewer":"Эльмира",
-    "date":"2024-11-07",
-    "review":"Подскажите, как оформить возврат, если не подойдёт.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"флешка"
   },
   {
     "id":430,
@@ -11698,18 +10822,6 @@
     "source":"real",
     "language":"ru",
     "product":"аэрогриль"
-  },
-  {
-    "id":286,
-    "product_name":"Распашной шкаф A BLVD Garand, 160x240х50 см, черный, белый",
-    "price_tenge":90000,
-    "reviewer":"Aruzhan",
-    "date":"2026-11-08",
-    "review":"За свою цену нормально, на пять баллов не тянет, на четыре можно.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"шкаф"
   },
   {
     "id":839,
@@ -12024,18 +11136,6 @@
     "product":"матрас"
   },
   {
-    "id":150,
-    "product_name":"Sugarlife крем SPF 50+ для всех типов кожи PA+++ для лица 30 г",
-    "price_tenge":1200,
-    "reviewer":"Маржан",
-    "date":"2026-06-12",
-    "review":"Жаксы екен, бірінші рет алып тұрмын.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"крем"
-  },
-  {
     "id":669,
     "product_name":"USB Flash карта GERLAX 6975011273610 16 Гб серебристый",
     "price_tenge":2032,
@@ -12108,18 +11208,6 @@
     "product":"аккумулятор"
   },
   {
-    "id":472,
-    "product_name":"Офисное кресло Sport&Fitness SFBRCS14, черный",
-    "price_tenge":14800,
-    "reviewer":"Аружан",
-    "date":"2024-01-18",
-    "review":"Не очень понял, как этим пользоваться, нужна инструкция.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"кресло"
-  },
-  {
     "id":155,
     "product_name":"Распашной шкаф A BLVD Garand, 80x240х50 см, белый",
     "price_tenge":51490,
@@ -12156,18 +11244,6 @@
     "product":"аэрогриль"
   },
   {
-    "id":399,
-    "product_name":"Распашной шкаф A BLVD Garand, 160x240х50 см, черный, белый",
-    "price_tenge":90000,
-    "reviewer":"Тимур",
-    "date":"2020-05-18",
-    "review":"Ничего страшного, но и ничего особенного.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"шкаф"
-  },
-  {
     "id":658,
     "product_name":"Вешалка напольная 655665, металл, 150x162 см, черный",
     "price_tenge":8003,
@@ -12178,18 +11254,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"вешалка"
-  },
-  {
-    "id":937,
-    "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
-    "price_tenge":849,
-    "reviewer":"Евгения",
-    "date":"2023-08-04",
-    "review":"Тот же самый товар, что и раньше, всё как всегда.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"спрей"
   },
   {
     "id":304,
@@ -12238,18 +11302,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"подгузники"
-  },
-  {
-    "id":699,
-    "product_name":"Пароочиститель WEX PowerSteam X + подарок серый, желтый",
-    "price_tenge":25900,
-    "reviewer":"Диана",
-    "date":"2021-09-12",
-    "review":"Отлично, всё понравилось, продавцу спасибо.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"пароочиститель"
   },
   {
     "id":697,
@@ -12358,18 +11410,6 @@
     "source":"synthetic",
     "language":"kk",
     "product":"кофемашина"
-  },
-  {
-    "id":261,
-    "product_name":"Аэрогриль EL-8L 8 л черный",
-    "price_tenge":17199,
-    "reviewer":"Кульсара",
-    "date":"2026-11-12",
-    "review":"Все пришло в порядке, раньше срока, спасибо службе, рада этому, но еще не приготовила ничего, надеюсь стоит своей цены, а так тот же цвет черный, какой и хотелось бы...",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"аэрогриль"
   },
   {
     "id":446,
@@ -12588,18 +11628,6 @@
     "product":"шкаф"
   },
   {
-    "id":98,
-    "product_name":"Телефон Balafunny BalaPhone",
-    "price_tenge":1625,
-    "reviewer":"Жумабек",
-    "date":"2025-11-24",
-    "review":"Одни мелодии.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"телефон"
-  },
-  {
     "id":462,
     "product_name":"Распашной шкаф A BLVD Garand, 160x240х50 см, черный, белый",
     "price_tenge":90000,
@@ -12672,18 +11700,6 @@
     "product":"ноутбук"
   },
   {
-    "id":247,
-    "product_name":"Вешалка напольная 655665, металл, 150x162 см, черный",
-    "price_tenge":8003,
-    "reviewer":"Тимур",
-    "date":"2024-07-27",
-    "review":"Пока не открывал, жду, когда будет нужно.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"вешалка"
-  },
-  {
     "id":547,
     "product_name":"Микрофон Hoco L15 черный",
     "price_tenge":4990,
@@ -12730,18 +11746,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"карта памяти"
-  },
-  {
-    "id":340,
-    "product_name":"Батарейка AAA Duracell 12 шт",
-    "price_tenge":940,
-    "reviewer":"Alua",
-    "date":"2022-05-15",
-    "review":"Нормально, ничего особенного.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"батарейка"
   },
   {
     "id":131,
@@ -13500,18 +12504,6 @@
     "product":"вешалка"
   },
   {
-    "id":613,
-    "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
-    "price_tenge":849,
-    "reviewer":"Эльмира",
-    "date":"2021-03-09",
-    "review":"Просто пишу отзыв, чтобы поддержать магазин, всё хорошо.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"спрей"
-  },
-  {
     "id":166,
     "product_name":"CHANEL Chance Eau Fraiche парфюмерная вода EDP 100 мл, для женщин",
     "price_tenge":109510,
@@ -13558,18 +12550,6 @@
     "source":"real",
     "language":"ru",
     "product":"аэрогриль"
-  },
-  {
-    "id":512,
-    "product_name":"Электрочайник ZielBer ZL-504 черный",
-    "price_tenge":4999,
-    "reviewer":"Абылайхан",
-    "date":"2022-04-16",
-    "review":"Купил, потому что понравились отзывы, пока всё в порядке.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"чайник"
   },
   {
     "id":404,
@@ -13968,18 +12948,6 @@
     "product":"крем"
   },
   {
-    "id":510,
-    "product_name":"Батарейка AAA Duracell 12 шт",
-    "price_tenge":940,
-    "reviewer":"Азамат",
-    "date":"2026-04-25",
-    "review":"Что-то не то, но пока не могу сказать точнее.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"батарейка"
-  },
-  {
     "id":915,
     "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
     "price_tenge":849,
@@ -14002,18 +12970,6 @@
     "source":"real",
     "language":"ru",
     "product":"спрей"
-  },
-  {
-    "id":348,
-    "product_name":"Внешний аккумулятор Xiaomi Mi Power Bank 3 Pro 20000 мАч черный",
-    "price_tenge":9800,
-    "reviewer":"Светлана",
-    "date":"2026-07-21",
-    "review":"Бәрі дұрыс, сатушыға рақмет.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"kk",
-    "product":"аккумулятор"
   },
   {
     "id":761,
@@ -14242,18 +13198,6 @@
     "source":"synthetic",
     "language":"kk",
     "product":"чайник"
-  },
-  {
-    "id":193,
-    "product_name":"Зарядное устройство OMG L01 Lightning, USB Type-C 30 Вт белый",
-    "price_tenge":4990,
-    "reviewer":"Данияр",
-    "date":"2026-01-07",
-    "review":"Нормальная зарядка.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"зарядное устройство"
   },
   {
     "id":507,
@@ -14544,18 +13488,6 @@
     "product":"машинка"
   },
   {
-    "id":850,
-    "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
-    "price_tenge":849,
-    "reviewer":"Asem",
-    "date":"2026-05-28",
-    "review":"Бағасына сай, жаман емес.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"kk",
-    "product":"спрей"
-  },
-  {
     "id":611,
     "product_name":"Клавиатура MINSHANG MS-988 черный",
     "price_tenge":2900,
@@ -14578,18 +13510,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"попсокет"
-  },
-  {
-    "id":578,
-    "product_name":"Сумка 9011 до 15.6\" черный",
-    "price_tenge":2906,
-    "reviewer":"Айгуль",
-    "date":"2024-10-29",
-    "review":"Товар доставили раньше срока. Качественный, вместительная сумка.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"сумка"
   },
   {
     "id":447,
@@ -14818,30 +13738,6 @@
     "source":"real",
     "language":"ru",
     "product":"парфюм"
-  },
-  {
-    "id":573,
-    "product_name":"Сумка 9011 до 15.6\" черный",
-    "price_tenge":2906,
-    "reviewer":"Бакыт",
-    "date":"2025-09-11",
-    "review":"Клей жазылған ба, күйген ба түсінбедім.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"сумка"
-  },
-  {
-    "id":505,
-    "product_name":"Портативная колонка JBL GO 4 черный",
-    "price_tenge":15500,
-    "reviewer":"Андрей",
-    "date":"2024-01-22",
-    "review":"Стоит денег, но придирки у меня есть, ничего критичного.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"колонка"
   },
   {
     "id":911,
@@ -15120,18 +14016,6 @@
     "product":"спрей"
   },
   {
-    "id":704,
-    "product_name":"Сумка 9011 до 15.6\" черный",
-    "price_tenge":2906,
-    "reviewer":"Наталья",
-    "date":"2026-08-12",
-    "review":"Купила впрок, пользоваться ещё не начала.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"сумка"
-  },
-  {
     "id":420,
     "product_name":"Ручной штатив Borofone BY14 черный",
     "price_tenge":1945,
@@ -15178,18 +14062,6 @@
     "source":"real",
     "language":"kk",
     "product":"попсокет"
-  },
-  {
-    "id":192,
-    "product_name":"Чехол для Apple iPhone 13, iPhone 14, iPhone 15 рисунок",
-    "price_tenge":789,
-    "reviewer":"Марат",
-    "date":"2024-08-04",
-    "review":"Пока без комментариев.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"чехол"
   },
   {
     "id":190,
@@ -15912,18 +14784,6 @@
     "product":"ноутбук"
   },
   {
-    "id":511,
-    "product_name":"Микрофон SinG-e 2М506 черный, серый",
-    "price_tenge":7890,
-    "reviewer":"Мадина",
-    "date":"2022-04-18",
-    "review":"Могу сказать только, что доставили быстро.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"микрофон"
-  },
-  {
     "id":276,
     "product_name":"Машинка Police Lamborghini на радиоуправлении 115567",
     "price_tenge":3250,
@@ -16032,18 +14892,6 @@
     "product":"шкаф"
   },
   {
-    "id":330,
-    "product_name":"Офисное кресло Sport&Fitness SFBRCS14, черный",
-    "price_tenge":14800,
-    "reviewer":"Алибек",
-    "date":"2020-10-12",
-    "review":"Хороший товар, всем советую.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"кресло"
-  },
-  {
     "id":113,
     "product_name":"Liv Delano Lost Cherry парфюмированный спрей 100 мл, для женщин",
     "price_tenge":849,
@@ -16090,18 +14938,6 @@
     "source":"real",
     "language":"ru",
     "product":"зарядное устройство"
-  },
-  {
-    "id":568,
-    "product_name":"Попсокет Anker попсокет черный",
-    "price_tenge":50,
-    "reviewer":"Алексей",
-    "date":"2024-07-03",
-    "review":"Покупали на подарок, подарили, никто не жаловался.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"попсокет"
   },
   {
     "id":132,
@@ -16368,18 +15204,6 @@
     "product":"микрофон"
   },
   {
-    "id":429,
-    "product_name":"Портативная колонка OPPONAI Bas-8238 черный",
-    "price_tenge":33930,
-    "reviewer":"Жандос",
-    "date":"2024-09-20",
-    "review":"Заказ получили, всё в целости.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"колонка"
-  },
-  {
     "id":21,
     "product_name":"Офисное кресло Sport&Fitness SFBRCS14, черный",
     "price_tenge":14800,
@@ -16572,18 +15396,6 @@
     "product":"вешалка"
   },
   {
-    "id":116,
-    "product_name":"Пароочиститель WEX PowerSteam X + подарок серый, желтый",
-    "price_tenge":25900,
-    "reviewer":"Ruslan",
-    "date":"2024-12-27",
-    "review":"Не знаю, что написать, пока коробка не вскрыта.",
-    "problem_type":"other",
-    "source":"synthetic",
-    "language":"ru",
-    "product":"пароочиститель"
-  },
-  {
     "id":572,
     "product_name":"Наушники HYDRA S61 черный",
     "price_tenge":4990,
@@ -16618,18 +15430,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"кабель"
-  },
-  {
-    "id":570,
-    "product_name":"Сумка 9011 до 15.6\" черный",
-    "price_tenge":2906,
-    "reviewer":"Алмаз",
-    "date":"2025-10-27",
-    "review":"Керемет, ұстауға болады жалпы.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"сумка"
   },
   {
     "id":478,
@@ -16690,18 +15490,6 @@
     "source":"synthetic",
     "language":"ru",
     "product":"микрофон"
-  },
-  {
-    "id":83,
-    "product_name":"Машинка Police Lamborghini на радиоуправлении 115567",
-    "price_tenge":3250,
-    "reviewer":"Аружан",
-    "date":"2025-10-01",
-    "review":"Качество.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"машинка"
   },
   {
     "id":914,
@@ -17076,18 +15864,6 @@
     "product":"кабель"
   },
   {
-    "id":657,
-    "product_name":"Распашной шкаф A BLVD Garand, 160x240х50 см, черный, белый",
-    "price_tenge":90000,
-    "reviewer":"Гулиза",
-    "date":"2026-01-06",
-    "review":"Хорошо было бы если в заказ входило бы сборка мебели.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"шкаф"
-  },
-  {
     "id":888,
     "product_name":"Распашной шкаф A BLVD Garand, 80x240х50 см, белый",
     "price_tenge":51490,
@@ -17180,18 +15956,6 @@
     "review":"Не включается, чёрный экран.",
     "problem_type":"damaged",
     "source":"synthetic",
-    "language":"ru",
-    "product":"ноутбук"
-  },
-  {
-    "id":497,
-    "product_name":"Ноутбук HYDRA Home H20 15.6\" \/ Intel Pentium N4200 \/ 12 Гб \/ SSD 512 Гб \/ HD Graphics 500 \/ Win 10 \/ MKII серебристый",
-    "price_tenge":160000,
-    "reviewer":"Мейіржан",
-    "date":"2024-03-23",
-    "review":"Для школу купили, пока все отлично работает.",
-    "problem_type":"other",
-    "source":"real",
     "language":"ru",
     "product":"ноутбук"
   },

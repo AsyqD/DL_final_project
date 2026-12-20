@@ -456,18 +456,6 @@
     "product":"клавиатура"
   },
   {
-    "id":742,
-    "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
-    "price_tenge":43877,
-    "reviewer":"Назым",
-    "date":"2026-07-28",
-    "review":"За такую цену конечно грех жаловаться.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"диван"
-  },
-  {
     "id":56,
     "product_name":"Батарейка AAA Duracell 12 шт",
     "price_tenge":940,
@@ -852,18 +840,6 @@
     "product":"вешалка"
   },
   {
-    "id":439,
-    "product_name":"USB Flash карта GERLAX 6975011273610 16 Гб серебристый",
-    "price_tenge":2032,
-    "reviewer":"Ақжол",
-    "date":"2026-09-01",
-    "review":"Алуға кеңес бермеймін.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"флешка"
-  },
-  {
     "id":531,
     "product_name":"Мышь X-Game XM-775OGB черный",
     "price_tenge":986,
@@ -874,18 +850,6 @@
     "source":"real",
     "language":"ru",
     "product":"мышь"
-  },
-  {
-    "id":639,
-    "product_name":"Вешалка напольная Hancer VNO-756, металл\/пластик, 150x110 см, белый",
-    "price_tenge":4597,
-    "reviewer":"Гульмира",
-    "date":"2024-11-07",
-    "review":"Спасибо, очень хорошая вещь и доставка быстрая и цена удобная.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"вешалка"
   },
   {
     "id":493,
@@ -958,18 +922,6 @@
     "source":"real",
     "language":"ru",
     "product":"аэрогриль"
-  },
-  {
-    "id":42,
-    "product_name":"Батарейка AAA Duracell 12 шт",
-    "price_tenge":940,
-    "reviewer":"Надежда",
-    "date":"2026-12-08",
-    "review":"Да, пришло вовремя. Срок годности, батарейки свежие. А вот упаковка на картинке все в одной с виду удобной упаковке, контейнере. На самом деле 6 обычных упаковок по 2 штуки.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"батарейка"
   },
   {
     "id":233,
@@ -1272,18 +1224,6 @@
     "product":"шкаф"
   },
   {
-    "id":423,
-    "product_name":"Ручной штатив Borofone BY14 черный",
-    "price_tenge":1945,
-    "reviewer":"Тұнық",
-    "date":"2026-05-04",
-    "review":"Сапасы бағасына сай екен!",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"штатив"
-  },
-  {
     "id":111,
     "product_name":"Подгузники-трусики Huggies Ultra Comfort 5 для мальчиков 12-17 кг 42 шт",
     "price_tenge":7026,
@@ -1500,18 +1440,6 @@
     "product":"диван"
   },
   {
-    "id":680,
-    "product_name":"Матрас T0970, 80x190x8 см",
-    "price_tenge":8004,
-    "reviewer":"Артем",
-    "date":"2026-11-11",
-    "review":"Матрасы хорошие, но упаковка никакая.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"матрас"
-  },
-  {
     "id":88,
     "product_name":"Телефон Balafunny BalaPhone",
     "price_tenge":1625,
@@ -1546,30 +1474,6 @@
     "source":"real",
     "language":"ru",
     "product":"батарейка"
-  },
-  {
-    "id":155,
-    "product_name":"CHANEL Chance Eau Fraiche парфюмерная вода EDP 100 мл, для женщин",
-    "price_tenge":109510,
-    "reviewer":"Ольга",
-    "date":"2026-03-31",
-    "review":"Спасибо большое. Товар пришёл на день раньше. Мне всё понравилось.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"парфюм"
-  },
-  {
-    "id":379,
-    "product_name":"Микрофон SinG-e 2М506 черный, серый",
-    "price_tenge":7890,
-    "reviewer":"Кундыз",
-    "date":"2026-05-03",
-    "review":"Сатушы жаман, грубый екен. Звандама деп ұрысып берді. Алмаңыздар, нашар.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"микрофон"
   },
   {
     "id":550,
@@ -1704,18 +1608,6 @@
     "product":"чехол"
   },
   {
-    "id":732,
-    "product_name":"Диван Комфорт, 210х80 см, обивка микровелюр, серый",
-    "price_tenge":43877,
-    "reviewer":"Гульмира",
-    "date":"2026-09-22",
-    "review":"Спасибо, очень хороший диван. Мне понравилось.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"диван"
-  },
-  {
     "id":178,
     "product_name":"Кабель Lige USB TypeC (M), Lightning, 1 м, Шнур айфон Type-C Lightning белый",
     "price_tenge":279,
@@ -1738,18 +1630,6 @@
     "source":"real",
     "language":"ru",
     "product":"аэрогриль"
-  },
-  {
-    "id":198,
-    "product_name":"Чехол для Apple iPhone 13, iPhone 14, iPhone 15 рисунок",
-    "price_tenge":789,
-    "reviewer":"Дархан",
-    "date":"2026-11-30",
-    "review":"Екі жеті жоқ.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"чехол"
   },
   {
     "id":616,
@@ -1893,18 +1773,6 @@
     "problem_type":"damaged",
     "source":"real",
     "language":"kk",
-    "product":"стабилизатор"
-  },
-  {
-    "id":470,
-    "product_name":"Стабилизатор напряжения 1 кВт АСН-1000\/1-Ц Ресанта релейный, 140-260В, однофазный 63\/6\/2",
-    "price_tenge":21890,
-    "reviewer":"Ботагоз",
-    "date":"2020-11-29",
-    "review":"👍",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
     "product":"стабилизатор"
   },
   {
@@ -2064,18 +1932,6 @@
     "product":"сумка"
   },
   {
-    "id":234,
-    "product_name":"Попсокет Anker попсокет черный",
-    "price_tenge":50,
-    "reviewer":"Акмарал",
-    "date":"2026-12-14",
-    "review":"Ұнады.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"попсокет"
-  },
-  {
     "id":693,
     "product_name":"Матрас T0970, 80x190x8 см",
     "price_tenge":8004,
@@ -2184,18 +2040,6 @@
     "product":"шкаф"
   },
   {
-    "id":51,
-    "product_name":"Батарейка AAA Duracell 12 шт",
-    "price_tenge":940,
-    "reviewer":"Айгерім",
-    "date":"2026-06-06",
-    "review":"Мизинец екен. Өзім түсінбей заказ бергенімдін.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"kk",
-    "product":"батарейка"
-  },
-  {
     "id":327,
     "product_name":"Электрочайник ZY-303 черный, серебристый",
     "price_tenge":2997,
@@ -2230,18 +2074,6 @@
     "source":"real",
     "language":"kk",
     "product":"флешка"
-  },
-  {
-    "id":648,
-    "product_name":"Распашной шкаф A BLVD Garand, 160x240х50 см, черный, белый",
-    "price_tenge":90000,
-    "reviewer":"Амина",
-    "date":"2026-03-10",
-    "review":"Мне понравилось, для своей цены стоит, вместительный удобно хранить вещи.",
-    "problem_type":"other",
-    "source":"real",
-    "language":"ru",
-    "product":"шкаф"
   },
   {
     "id":237,
