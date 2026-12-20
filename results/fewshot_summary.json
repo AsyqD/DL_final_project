@@ -1,0 +1,13 @@
+{
+ "setup": "few-shot",
+ "field_acc": 0.3860544217687074,
+ "acc_product": 0.20918367346938777,
+ "acc_problem_type": 0.5,
+ "acc_language": 0.4489795918367347,
+ "valid_json": 1.0,
+ "halluc_rate": 0.6836734693877551,
+ "peak_gpu_gb": 3.251142144,
+ "latency_s": 6.667118503070646,
+ "train_time_s": 0,
+ "model": "Qwen/Qwen2.5-0.5B-Instruct"
+}
