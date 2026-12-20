@@ -16,7 +16,7 @@ from datetime import datetime
 from pathlib import Path
 
 RAW_DIR = Path(__file__).resolve().parent.parent / "data" / "raw"
-OUTPUT_FILE = Path(__file__).resolve().parent.parent / "data" / "train" / "real_reviews_from_kaspi_kz.json"
+OUTPUT_FILE = Path(__file__).resolve().parent.parent / "data" / "real_reviews_from_kaspi_kz.json"
 
 HELPFUL_LINE = re.compile(r"\n\d+ человек\(а\) посчитал\(и\) отзыв полезным\n?")
 LABEL_PREFIX = re.compile(r"^(Достоинства|Недостатки|Комментарий):\s*")
