@@ -1,0 +1,17 @@
+{
+ "setup": "lora_r8",
+ "field_acc": 0.6195652173913043,
+ "acc_product": 0.2826086956521739,
+ "acc_problem_type": 0.6195652173913043,
+ "acc_language": 0.9565217391304348,
+ "valid_json": 1.0,
+ "halluc_rate": 0.13043478260869565,
+ "peak_gpu_gb": 1.059165696,
+ "latency_s": 8.347641723920116,
+ "rank": 8,
+ "trainable_params": 4399104,
+ "total_params": 498431872,
+ "train_time_s": 333.52337660000194,
+ "train_peak_gpu_gb": 1.794506752,
+ "model": "Qwen/Qwen2.5-0.5B-Instruct"
+}

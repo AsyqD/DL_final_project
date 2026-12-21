@@ -1,0 +1,17 @@
+{
+ "setup": "lora_r32",
+ "field_acc": 0.6413043478260869,
+ "acc_product": 0.34782608695652173,
+ "acc_problem_type": 0.6195652173913043,
+ "acc_language": 0.9565217391304348,
+ "valid_json": 1.0,
+ "halluc_rate": 0.05434782608695652,
+ "peak_gpu_gb": 1.111954944,
+ "latency_s": 9.119063275007015,
+ "rank": 32,
+ "trainable_params": 17596416,
+ "total_params": 511629184,
+ "train_time_s": 302.50284500001,
+ "train_peak_gpu_gb": 2.005663744,
+ "model": "Qwen/Qwen2.5-0.5B-Instruct"
+}
