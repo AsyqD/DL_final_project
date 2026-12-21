@@ -1,0 +1,19 @@
+{
+ "setup": "qlora_r32_s42",
+ "field_acc": 0.6304347826086957,
+ "acc_product": 0.31521739130434784,
+ "acc_problem_type": 0.6195652173913043,
+ "acc_language": 0.9565217391304348,
+ "valid_json": 1.0,
+ "halluc_rate": 0.05434782608695652,
+ "peak_gpu_gb": 0.865885696,
+ "latency_s": 9.641475588047836,
+ "rank": 32,
+ "quantized": true,
+ "seed": 42,
+ "trainable_params": 17596416,
+ "total_params": 511629184,
+ "train_time_s": 550.6271959999576,
+ "train_peak_gpu_gb": 2.037582336,
+ "model": "Qwen/Qwen2.5-0.5B-Instruct"
+}

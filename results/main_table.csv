@@ -1,0 +1,4 @@
+setup,field_acc,acc_product,acc_problem_type,acc_language,valid_json,halluc_rate,peak_gpu_gb,latency_s,train_time_s,trainable_params
+few-shot,0.386,0.209,0.5,0.449,1.0,0.684,3.251,6.667,0.0,
+LoRA r=32,0.663,0.357,0.668,0.964,1.0,0.031,1.101,8.585,302.503,17596416.0
+QLoRA r=32,0.658,0.357,0.658,0.959,1.0,0.026,0.57,10.269,550.627,17596416.0
